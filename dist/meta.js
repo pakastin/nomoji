@@ -1,4 +1,4 @@
-const emojiGroups = [
+export default [
   {
     "type": "Group",
     "name": "Smileys & Emotion",

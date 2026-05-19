@@ -22,8 +22,9 @@
     <p>
       <a href="https://github.com/pakastin/nomoji">Source code</a>
     </p>
-    <script src="meta.js"></script>
-    <script>
+    <script type="module">
+      import emojiGroups from "./meta.js";
+
       const variantsLink = document.querySelector("#variants-link");
       const url = new URL(location.href);
       const showVariants = url.searchParams.get("variants") != null;
