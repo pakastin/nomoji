@@ -487,6 +487,11 @@
             "variants": []
           },
           {
+            "filename": "1faea.svg",
+            "description": "distorted face",
+            "variants": []
+          },
+          {
             "filename": "1f97a.svg",
             "description": "pleading face",
             "variants": []
@@ -885,6 +890,11 @@
           {
             "filename": "1f4a2.svg",
             "description": "anger symbol",
+            "variants": []
+          },
+          {
+            "filename": "1faef.svg",
+            "description": "fight cloud",
             "variants": []
           },
           {
@@ -6728,6 +6738,11 @@
             "filename": "1f9cc.svg",
             "description": "troll",
             "variants": []
+          },
+          {
+            "filename": "1fac8.svg",
+            "description": "hairy creature",
+            "variants": []
           }
         ]
       },
@@ -7906,6 +7921,32 @@
             ]
           },
           {
+            "filename": "1f9d1_200d_1fa70.svg",
+            "description": "ballet dancer",
+            "variants": [
+              {
+                "filename": "1f9d1_1f3fb_200d_1fa70.svg",
+                "description": "ballet dancer: light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1fa70.svg",
+                "description": "ballet dancer: medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1fa70.svg",
+                "description": "ballet dancer: medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1fa70.svg",
+                "description": "ballet dancer: medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1fa70.svg",
+                "description": "ballet dancer: dark skin tone"
+              }
+            ]
+          },
+          {
             "filename": "1f483.svg",
             "description": "woman dancing",
             "variants": [
@@ -7986,17 +8027,320 @@
           {
             "filename": "1f46f.svg",
             "description": "people with bunny ears",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f46f_1f3fb.svg",
+                "description": "people with bunny ears: light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fc.svg",
+                "description": "people with bunny ears: medium-light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fd.svg",
+                "description": "people with bunny ears: medium skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fe.svg",
+                "description": "people with bunny ears: medium-dark skin tone"
+              },
+              {
+                "filename": "1f46f_1f3ff.svg",
+                "description": "people with bunny ears: dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f46f_200d_2642.svg",
             "description": "men with bunny ears",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f46f_1f3fb_200d_2642.svg",
+                "description": "men with bunny ears: light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fc_200d_2642.svg",
+                "description": "men with bunny ears: medium-light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fd_200d_2642.svg",
+                "description": "men with bunny ears: medium skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fe_200d_2642.svg",
+                "description": "men with bunny ears: medium-dark skin tone"
+              },
+              {
+                "filename": "1f46f_1f3ff_200d_2642.svg",
+                "description": "men with bunny ears: dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f46f_200d_2640.svg",
             "description": "women with bunny ears",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f46f_1f3fb_200d_2640.svg",
+                "description": "women with bunny ears: light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fc_200d_2640.svg",
+                "description": "women with bunny ears: medium-light skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fd_200d_2640.svg",
+                "description": "women with bunny ears: medium skin tone"
+              },
+              {
+                "filename": "1f46f_1f3fe_200d_2640.svg",
+                "description": "women with bunny ears: medium-dark skin tone"
+              },
+              {
+                "filename": "1f46f_1f3ff_200d_2640.svg",
+                "description": "women with bunny ears: dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1f430_200d_1f9d1_1f3fc.svg",
+                "description": "people with bunny ears: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1f430_200d_1f9d1_1f3fd.svg",
+                "description": "people with bunny ears: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1f430_200d_1f9d1_1f3fe.svg",
+                "description": "people with bunny ears: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1f430_200d_1f9d1_1f3ff.svg",
+                "description": "people with bunny ears: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1f430_200d_1f9d1_1f3fb.svg",
+                "description": "people with bunny ears: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1f430_200d_1f9d1_1f3fd.svg",
+                "description": "people with bunny ears: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1f430_200d_1f9d1_1f3fe.svg",
+                "description": "people with bunny ears: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1f430_200d_1f9d1_1f3ff.svg",
+                "description": "people with bunny ears: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1f430_200d_1f9d1_1f3fb.svg",
+                "description": "people with bunny ears: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1f430_200d_1f9d1_1f3fc.svg",
+                "description": "people with bunny ears: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1f430_200d_1f9d1_1f3fe.svg",
+                "description": "people with bunny ears: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1f430_200d_1f9d1_1f3ff.svg",
+                "description": "people with bunny ears: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1f430_200d_1f9d1_1f3fb.svg",
+                "description": "people with bunny ears: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1f430_200d_1f9d1_1f3fc.svg",
+                "description": "people with bunny ears: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1f430_200d_1f9d1_1f3fd.svg",
+                "description": "people with bunny ears: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1f430_200d_1f9d1_1f3ff.svg",
+                "description": "people with bunny ears: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1f430_200d_1f9d1_1f3fb.svg",
+                "description": "people with bunny ears: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1f430_200d_1f9d1_1f3fc.svg",
+                "description": "people with bunny ears: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1f430_200d_1f9d1_1f3fd.svg",
+                "description": "people with bunny ears: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1f430_200d_1f9d1_1f3fe.svg",
+                "description": "people with bunny ears: dark skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1f430_200d_1f468_1f3fc.svg",
+                "description": "men with bunny ears: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1f430_200d_1f468_1f3fd.svg",
+                "description": "men with bunny ears: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1f430_200d_1f468_1f3fe.svg",
+                "description": "men with bunny ears: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1f430_200d_1f468_1f3ff.svg",
+                "description": "men with bunny ears: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1f430_200d_1f468_1f3fb.svg",
+                "description": "men with bunny ears: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1f430_200d_1f468_1f3fd.svg",
+                "description": "men with bunny ears: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1f430_200d_1f468_1f3fe.svg",
+                "description": "men with bunny ears: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1f430_200d_1f468_1f3ff.svg",
+                "description": "men with bunny ears: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1f430_200d_1f468_1f3fb.svg",
+                "description": "men with bunny ears: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1f430_200d_1f468_1f3fc.svg",
+                "description": "men with bunny ears: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1f430_200d_1f468_1f3fe.svg",
+                "description": "men with bunny ears: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1f430_200d_1f468_1f3ff.svg",
+                "description": "men with bunny ears: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1f430_200d_1f468_1f3fb.svg",
+                "description": "men with bunny ears: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1f430_200d_1f468_1f3fc.svg",
+                "description": "men with bunny ears: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1f430_200d_1f468_1f3fd.svg",
+                "description": "men with bunny ears: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1f430_200d_1f468_1f3ff.svg",
+                "description": "men with bunny ears: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1f430_200d_1f468_1f3fb.svg",
+                "description": "men with bunny ears: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1f430_200d_1f468_1f3fc.svg",
+                "description": "men with bunny ears: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1f430_200d_1f468_1f3fd.svg",
+                "description": "men with bunny ears: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1f430_200d_1f468_1f3fe.svg",
+                "description": "men with bunny ears: dark skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1f430_200d_1f469_1f3fc.svg",
+                "description": "women with bunny ears: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1f430_200d_1f469_1f3fd.svg",
+                "description": "women with bunny ears: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1f430_200d_1f469_1f3fe.svg",
+                "description": "women with bunny ears: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1f430_200d_1f469_1f3ff.svg",
+                "description": "women with bunny ears: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1f430_200d_1f469_1f3fb.svg",
+                "description": "women with bunny ears: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1f430_200d_1f469_1f3fd.svg",
+                "description": "women with bunny ears: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1f430_200d_1f469_1f3fe.svg",
+                "description": "women with bunny ears: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1f430_200d_1f469_1f3ff.svg",
+                "description": "women with bunny ears: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1f430_200d_1f469_1f3fb.svg",
+                "description": "women with bunny ears: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1f430_200d_1f469_1f3fc.svg",
+                "description": "women with bunny ears: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1f430_200d_1f469_1f3fe.svg",
+                "description": "women with bunny ears: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1f430_200d_1f469_1f3ff.svg",
+                "description": "women with bunny ears: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1f430_200d_1f469_1f3fb.svg",
+                "description": "women with bunny ears: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1f430_200d_1f469_1f3fc.svg",
+                "description": "women with bunny ears: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1f430_200d_1f469_1f3fd.svg",
+                "description": "women with bunny ears: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1f430_200d_1f469_1f3ff.svg",
+                "description": "women with bunny ears: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1f430_200d_1f469_1f3fb.svg",
+                "description": "women with bunny ears: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1f430_200d_1f469_1f3fc.svg",
+                "description": "women with bunny ears: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1f430_200d_1f469_1f3fd.svg",
+                "description": "women with bunny ears: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1f430_200d_1f469_1f3fe.svg",
+                "description": "women with bunny ears: dark skin tone, medium-dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f9d6.svg",
@@ -8927,17 +9271,320 @@
           {
             "filename": "1f93c.svg",
             "description": "people wrestling",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f93c_1f3fb.svg",
+                "description": "people wrestling: light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fc.svg",
+                "description": "people wrestling: medium-light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fd.svg",
+                "description": "people wrestling: medium skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fe.svg",
+                "description": "people wrestling: medium-dark skin tone"
+              },
+              {
+                "filename": "1f93c_1f3ff.svg",
+                "description": "people wrestling: dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f93c_200d_2642.svg",
             "description": "men wrestling",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f93c_1f3fb_200d_2642.svg",
+                "description": "men wrestling: light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fc_200d_2642.svg",
+                "description": "men wrestling: medium-light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fd_200d_2642.svg",
+                "description": "men wrestling: medium skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fe_200d_2642.svg",
+                "description": "men wrestling: medium-dark skin tone"
+              },
+              {
+                "filename": "1f93c_1f3ff_200d_2642.svg",
+                "description": "men wrestling: dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f93c_200d_2640.svg",
             "description": "women wrestling",
-            "variants": []
+            "variants": [
+              {
+                "filename": "1f93c_1f3fb_200d_2640.svg",
+                "description": "women wrestling: light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fc_200d_2640.svg",
+                "description": "women wrestling: medium-light skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fd_200d_2640.svg",
+                "description": "women wrestling: medium skin tone"
+              },
+              {
+                "filename": "1f93c_1f3fe_200d_2640.svg",
+                "description": "women wrestling: medium-dark skin tone"
+              },
+              {
+                "filename": "1f93c_1f3ff_200d_2640.svg",
+                "description": "women wrestling: dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1faef_200d_1f9d1_1f3fc.svg",
+                "description": "people wrestling: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1faef_200d_1f9d1_1f3fd.svg",
+                "description": "people wrestling: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1faef_200d_1f9d1_1f3fe.svg",
+                "description": "people wrestling: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fb_200d_1faef_200d_1f9d1_1f3ff.svg",
+                "description": "people wrestling: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1faef_200d_1f9d1_1f3fb.svg",
+                "description": "people wrestling: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1faef_200d_1f9d1_1f3fd.svg",
+                "description": "people wrestling: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1faef_200d_1f9d1_1f3fe.svg",
+                "description": "people wrestling: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fc_200d_1faef_200d_1f9d1_1f3ff.svg",
+                "description": "people wrestling: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1faef_200d_1f9d1_1f3fb.svg",
+                "description": "people wrestling: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1faef_200d_1f9d1_1f3fc.svg",
+                "description": "people wrestling: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1faef_200d_1f9d1_1f3fe.svg",
+                "description": "people wrestling: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fd_200d_1faef_200d_1f9d1_1f3ff.svg",
+                "description": "people wrestling: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1faef_200d_1f9d1_1f3fb.svg",
+                "description": "people wrestling: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1faef_200d_1f9d1_1f3fc.svg",
+                "description": "people wrestling: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1faef_200d_1f9d1_1f3fd.svg",
+                "description": "people wrestling: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3fe_200d_1faef_200d_1f9d1_1f3ff.svg",
+                "description": "people wrestling: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1faef_200d_1f9d1_1f3fb.svg",
+                "description": "people wrestling: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1faef_200d_1f9d1_1f3fc.svg",
+                "description": "people wrestling: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1faef_200d_1f9d1_1f3fd.svg",
+                "description": "people wrestling: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f9d1_1f3ff_200d_1faef_200d_1f9d1_1f3fe.svg",
+                "description": "people wrestling: dark skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1faef_200d_1f468_1f3fc.svg",
+                "description": "men wrestling: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1faef_200d_1f468_1f3fd.svg",
+                "description": "men wrestling: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1faef_200d_1f468_1f3fe.svg",
+                "description": "men wrestling: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fb_200d_1faef_200d_1f468_1f3ff.svg",
+                "description": "men wrestling: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1faef_200d_1f468_1f3fb.svg",
+                "description": "men wrestling: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1faef_200d_1f468_1f3fd.svg",
+                "description": "men wrestling: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1faef_200d_1f468_1f3fe.svg",
+                "description": "men wrestling: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fc_200d_1faef_200d_1f468_1f3ff.svg",
+                "description": "men wrestling: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1faef_200d_1f468_1f3fb.svg",
+                "description": "men wrestling: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1faef_200d_1f468_1f3fc.svg",
+                "description": "men wrestling: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1faef_200d_1f468_1f3fe.svg",
+                "description": "men wrestling: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fd_200d_1faef_200d_1f468_1f3ff.svg",
+                "description": "men wrestling: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1faef_200d_1f468_1f3fb.svg",
+                "description": "men wrestling: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1faef_200d_1f468_1f3fc.svg",
+                "description": "men wrestling: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1faef_200d_1f468_1f3fd.svg",
+                "description": "men wrestling: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3fe_200d_1faef_200d_1f468_1f3ff.svg",
+                "description": "men wrestling: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1faef_200d_1f468_1f3fb.svg",
+                "description": "men wrestling: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1faef_200d_1f468_1f3fc.svg",
+                "description": "men wrestling: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1faef_200d_1f468_1f3fd.svg",
+                "description": "men wrestling: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f468_1f3ff_200d_1faef_200d_1f468_1f3fe.svg",
+                "description": "men wrestling: dark skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1faef_200d_1f469_1f3fc.svg",
+                "description": "women wrestling: light skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1faef_200d_1f469_1f3fd.svg",
+                "description": "women wrestling: light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1faef_200d_1f469_1f3fe.svg",
+                "description": "women wrestling: light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fb_200d_1faef_200d_1f469_1f3ff.svg",
+                "description": "women wrestling: light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1faef_200d_1f469_1f3fb.svg",
+                "description": "women wrestling: medium-light skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1faef_200d_1f469_1f3fd.svg",
+                "description": "women wrestling: medium-light skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1faef_200d_1f469_1f3fe.svg",
+                "description": "women wrestling: medium-light skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fc_200d_1faef_200d_1f469_1f3ff.svg",
+                "description": "women wrestling: medium-light skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1faef_200d_1f469_1f3fb.svg",
+                "description": "women wrestling: medium skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1faef_200d_1f469_1f3fc.svg",
+                "description": "women wrestling: medium skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1faef_200d_1f469_1f3fe.svg",
+                "description": "women wrestling: medium skin tone, medium-dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fd_200d_1faef_200d_1f469_1f3ff.svg",
+                "description": "women wrestling: medium skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1faef_200d_1f469_1f3fb.svg",
+                "description": "women wrestling: medium-dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1faef_200d_1f469_1f3fc.svg",
+                "description": "women wrestling: medium-dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1faef_200d_1f469_1f3fd.svg",
+                "description": "women wrestling: medium-dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3fe_200d_1faef_200d_1f469_1f3ff.svg",
+                "description": "women wrestling: medium-dark skin tone, dark skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1faef_200d_1f469_1f3fb.svg",
+                "description": "women wrestling: dark skin tone, light skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1faef_200d_1f469_1f3fc.svg",
+                "description": "women wrestling: dark skin tone, medium-light skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1faef_200d_1f469_1f3fd.svg",
+                "description": "women wrestling: dark skin tone, medium skin tone"
+              },
+              {
+                "filename": "1f469_1f3ff_200d_1faef_200d_1f469_1f3fe.svg",
+                "description": "women wrestling: dark skin tone, medium-dark skin tone"
+              }
+            ]
           },
           {
             "filename": "1f93d.svg",
@@ -11310,6 +11957,11 @@
             "variants": []
           },
           {
+            "filename": "1facd.svg",
+            "description": "orca",
+            "variants": []
+          },
+          {
             "filename": "1f9ad.svg",
             "description": "seal",
             "variants": []
@@ -12386,6 +13038,11 @@
           {
             "filename": "26f0.svg",
             "description": "mountain",
+            "variants": []
+          },
+          {
+            "filename": "1f6d8.svg",
+            "description": "landslide",
             "variants": []
           },
           {
@@ -14309,6 +14966,16 @@
             "variants": []
           },
           {
+            "filename": "1f3ba.svg",
+            "description": "trumpet",
+            "variants": []
+          },
+          {
+            "filename": "1fa8a.svg",
+            "description": "trombone",
+            "variants": []
+          },
+          {
             "filename": "1fa97.svg",
             "description": "accordion",
             "variants": []
@@ -14321,11 +14988,6 @@
           {
             "filename": "1f3b9.svg",
             "description": "musical keyboard",
-            "variants": []
-          },
-          {
-            "filename": "1f3ba.svg",
-            "description": "trumpet",
             "variants": []
           },
           {
@@ -14659,13 +15321,18 @@
         "name": "money",
         "emojis": [
           {
+            "filename": "1fa99.svg",
+            "description": "coin",
+            "variants": []
+          },
+          {
             "filename": "1f4b0.svg",
             "description": "money bag",
             "variants": []
           },
           {
-            "filename": "1fa99.svg",
-            "description": "coin",
+            "filename": "1fa8e.svg",
+            "description": "treasure chest",
             "variants": []
           },
           {

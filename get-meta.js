@@ -1,6 +1,6 @@
 import { stat, writeFile } from "fs/promises";
 
-const url = "https://unicode.org/Public/emoji/16.0/emoji-test.txt";
+const url = "https://www.unicode.org/Public/17.0.0/emoji/emoji-test.txt";
 
 const response = await fetch(url);
 
@@ -123,5 +123,5 @@ for (const group of results) {
 
 writeFile(
   "emojicodes.js",
-  `export default ${JSON.stringify(emojiCodes, null, 2)}`
+  `export default ${JSON.stringify(emojiCodes, null, 2)}`,
 );

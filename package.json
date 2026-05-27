@@ -1,6 +1,6 @@
 {
   "name": "nomoji",
-  "version": "16.1.1",
+  "version": "17.0.0",
   "main": "./dist/nomoji.js",
   "exports": {
     "import": "./src/nomoji.js",
@@ -8,6 +8,7 @@
   },
   "type": "module",
   "scripts": {
+    "upgrade": "node get-meta && node get-emojis && node fix-links && node build",
     "build": "npm run build-es && npm run build-cjs",
     "build-es": "rollup -p '@rollup/plugin-babel={ babelHelpers: \"bundled\", presets: [\"@babel/preset-env\"] }' --inlineDynamicImports -f iife -n nomoji -o dist/nomoji.js src/nomoji.js",
     "build-cjs": "rollup -p '@rollup/plugin-babel={ babelHelpers: \"bundled\", presets: [\"@babel/preset-env\"] }' --inlineDynamicImports -f cjs -n nomoji -o dist/nomoji.cjs src/nomoji.js",
