@@ -63,6 +63,11 @@ export default [
             "variants": []
           },
           {
+            "filename": "1faeb.svg",
+            "description": "cracking face",
+            "variants": []
+          },
+          {
             "filename": "1f609.svg",
             "description": "winking face",
             "variants": []
@@ -1733,6 +1738,58 @@ export default [
               {
                 "filename": "1f44e_1f3ff.svg",
                 "description": "thumbs down: dark skin tone"
+              }
+            ]
+          },
+          {
+            "filename": "1faf9.svg",
+            "description": "leftwards thumb sign",
+            "variants": [
+              {
+                "filename": "1faf9_1f3fb.svg",
+                "description": "leftwards thumb sign: light skin tone"
+              },
+              {
+                "filename": "1faf9_1f3fc.svg",
+                "description": "leftwards thumb sign: medium-light skin tone"
+              },
+              {
+                "filename": "1faf9_1f3fd.svg",
+                "description": "leftwards thumb sign: medium skin tone"
+              },
+              {
+                "filename": "1faf9_1f3fe.svg",
+                "description": "leftwards thumb sign: medium-dark skin tone"
+              },
+              {
+                "filename": "1faf9_1f3ff.svg",
+                "description": "leftwards thumb sign: dark skin tone"
+              }
+            ]
+          },
+          {
+            "filename": "1fafa.svg",
+            "description": "rightwards thumb sign",
+            "variants": [
+              {
+                "filename": "1fafa_1f3fb.svg",
+                "description": "rightwards thumb sign: light skin tone"
+              },
+              {
+                "filename": "1fafa_1f3fc.svg",
+                "description": "rightwards thumb sign: medium-light skin tone"
+              },
+              {
+                "filename": "1fafa_1f3fd.svg",
+                "description": "rightwards thumb sign: medium skin tone"
+              },
+              {
+                "filename": "1fafa_1f3fe.svg",
+                "description": "rightwards thumb sign: medium-dark skin tone"
+              },
+              {
+                "filename": "1fafa_1f3ff.svg",
+                "description": "rightwards thumb sign: dark skin tone"
               }
             ]
           },
@@ -12048,6 +12105,11 @@ export default [
             "variants": []
           },
           {
+            "filename": "1facc.svg",
+            "description": "monarch butterfly",
+            "variants": []
+          },
+          {
             "filename": "1f41b.svg",
             "description": "bug",
             "variants": []
@@ -12430,6 +12492,11 @@ export default [
           {
             "filename": "1f952.svg",
             "description": "cucumber",
+            "variants": []
+          },
+          {
+            "filename": "1fadd.svg",
+            "description": "pickle",
             "variants": []
           },
           {
@@ -13611,6 +13678,11 @@ export default [
         "name": "transport-water",
         "emojis": [
           {
+            "filename": "1f6d9.svg",
+            "description": "lighthouse",
+            "variants": []
+          },
+          {
             "filename": "2693.svg",
             "description": "anchor",
             "variants": []
@@ -14127,6 +14199,11 @@ export default [
           {
             "filename": "2604.svg",
             "description": "comet",
+            "variants": []
+          },
+          {
+            "filename": "1fa8b.svg",
+            "description": "meteor",
             "variants": []
           },
           {
@@ -15486,6 +15563,11 @@ export default [
             "filename": "1f4dd.svg",
             "description": "memo",
             "variants": []
+          },
+          {
+            "filename": "1fa8c.svg",
+            "description": "eraser",
+            "variants": []
           }
         ]
       },
@@ -15650,6 +15732,11 @@ export default [
         "type": "Subgroup",
         "name": "tool",
         "emojis": [
+          {
+            "filename": "1fa8d.svg",
+            "description": "net with handle",
+            "variants": []
+          },
           {
             "filename": "1f528.svg",
             "description": "hammer",
@@ -17824,7 +17911,7 @@ export default [
           },
           {
             "filename": "1f1ed_1f1f2.svg",
-            "description": "flag: Heard & McDonald Islands",
+            "description": "flag: Heard Island & McDonald Islands",
             "variants": []
           },
           {
@@ -18344,7 +18431,7 @@ export default [
           },
           {
             "filename": "1f1f8_1f1ed.svg",
-            "description": "flag: St. Helena",
+            "description": "flag: St. Helena, Ascension & Tristan da Cunha",
             "variants": []
           },
           {
@@ -18434,7 +18521,7 @@ export default [
           },
           {
             "filename": "1f1f9_1f1eb.svg",
-            "description": "flag: French Southern Territories",
+            "description": "flag: French Southern and Antarctic Lands",
             "variants": []
           },
           {

@@ -1,61 +1,59 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Generator: Adobe Illustrator 24.1.2, SVG Export Plug-In . SVG Version: 6.00 Build 0)  -->
-<svg version="1.1" id="Layer_1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" x="0px" y="0px"
-	 viewBox="0 0 128 128" style="enable-background:new 0 0 128 128;" xml:space="preserve">
-<g id="gold">
-	
-		<radialGradient id="face_1_" cx="63.6" cy="1696.9" r="56.9597" gradientTransform="matrix(1 0 0 1 0 -1634)" gradientUnits="userSpaceOnUse">
-		<stop  offset="0.5" style="stop-color:#FDE030"/>
-		<stop  offset="0.92" style="stop-color:#F7C02B"/>
-		<stop  offset="1" style="stop-color:#F4A223"/>
-	</radialGradient>
-	<path id="face" style="fill:url(#face_1_);" d="M63.6,118.8c-27.9,0-58-17.5-58-55.9S35.7,7,63.6,7c15.5,0,29.8,5.1,40.4,14.4
-		c11.5,10.2,17.6,24.6,17.6,41.5s-6.1,31.2-17.6,41.4C93.4,113.6,79,118.8,63.6,118.8z"/>
-	<path style="fill:#EB8F00;" d="M111.49,29.67c5.33,8.6,8.11,18.84,8.11,30.23c0,16.9-6.1,31.2-17.6,41.4
-		c-10.6,9.3-25,14.5-40.4,14.5c-18.06,0-37-7.35-48.18-22.94c10.76,17.66,31,25.94,50.18,25.94c15.4,0,29.8-5.2,40.4-14.5
-		c11.5-10.2,17.6-24.5,17.6-41.4C121.6,50.16,118.13,38.84,111.49,29.67z"/>
-</g>
-<g id="facial_expressions">
-	<g id="flushed-face">
-		<g id="blush">
-			
-				<radialGradient id="SVGID_1_" cx="78.3084" cy="-948.814" r="19.44" gradientTransform="matrix(0.98 0 0 -0.93 -49.42 -800.35)" gradientUnits="userSpaceOnUse">
-				<stop  offset="0" style="stop-color:#ED7770"/>
-				<stop  offset="0.9" style="stop-color:#ED7770;stop-opacity:0"/>
-			</radialGradient>
-			<circle style="opacity:0.8;fill:url(#SVGID_1_);enable-background:new    ;" cx="27.2" cy="82.2" r="17.5"/>
-			
-				<radialGradient id="SVGID_2_" cx="147.368" cy="-948.814" r="19.44" gradientTransform="matrix(0.98 0 0 -0.93 -49.42 -800.35)" gradientUnits="userSpaceOnUse">
-				<stop  offset="0" style="stop-color:#ED7770"/>
-				<stop  offset="0.9" style="stop-color:#ED7770;stop-opacity:0"/>
-			</radialGradient>
-			<circle style="opacity:0.8;fill:url(#SVGID_2_);enable-background:new    ;" cx="94.88" cy="82.2" r="17.5"/>
-			
-				<radialGradient id="SVGID_3_" cx="147.43" cy="-923.9" r="19.44" gradientTransform="matrix(1 0 0 -1 0 130)" gradientUnits="userSpaceOnUse">
-				<stop  offset="0" style="stop-color:#ED7770"/>
-				<stop  offset="0.9" style="stop-color:#ED7770;stop-opacity:0"/>
-			</radialGradient>
-			<circle style="opacity:0.8;fill:url(#SVGID_3_);enable-background:new    ;" cx="99.8" cy="82.2" r="17.5"/>
-		</g>
-		
-			<line id="mouth" style="fill:none;stroke:#35220B;stroke-width:8;stroke-linecap:round;stroke-linejoin:round;" x1="56" y1="96" x2="71" y2="96"/>
-		<g id="eyes">
-			<g id="peepers">
-				<path style="fill:#FFFFFF;" d="M89.2,41.8c9.61,0,17.4,7.79,17.4,17.4c0,9.61-7.79,17.4-17.4,17.4s-17.4-7.79-17.4-17.4v0
-					C71.81,49.59,79.59,41.81,89.2,41.8"/>
-				<ellipse style="fill:#422B0D;" cx="89.2" cy="59.2" rx="7.5" ry="7.6"/>
-				<path style="fill:#FFFFFF;" d="M38.7,41.7c9.61,0,17.4,7.79,17.4,17.4s-7.79,17.4-17.4,17.4s-17.4-7.79-17.4-17.4
-					C21.31,49.49,29.09,41.71,38.7,41.7"/>
-				<ellipse style="fill:#422B0D;" cx="38.7" cy="59.1" rx="7.5" ry="7.6"/>
-			</g>
-			<g id="eyebrows">
-				<path style="fill:#422B0D;" d="M46.56,27.27h0.1c0.95,0.35,2-0.14,2.35-1.09c0.35-0.95-0.14-2-1.09-2.35
-					c-1.79-0.8-3.69-1.31-5.64-1.5c-5.25-0.63-10.55,0.77-14.8,3.92c-2,1.51,0.07,4.06,2.05,3.06
-					C34.82,26.74,40.82,26.02,46.56,27.27z"/>
-				<path style="fill:#422B0D;" d="M80.86,27.27h-0.1c-0.95,0.35-2-0.14-2.35-1.09c-0.35-0.95,0.14-2,1.09-2.35
-					c1.79-0.8,3.69-1.31,5.64-1.5c5.25-0.63,10.55,0.77,14.8,3.92c2,1.51-0.07,4.06-2,3.06C92.64,26.73,86.62,26.01,80.86,27.27z"/>
-			</g>
-		</g>
-	</g>
-</g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 128 128">
+  <defs>
+    <radialGradient id="radial-gradient" cx="64" cy="64" fx="64" fy="64" r="56.9596795" gradientUnits="userSpaceOnUse">
+      <stop offset=".5" stop-color="#fde030"/>
+      <stop offset=".9188" stop-color="#f7c02b"/>
+      <stop offset="1" stop-color="#f4a223"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-2" cx="15.8205326" cy="117.259327" fx="15.8205326" fy="117.259327" r="23.0294927" gradientTransform="translate(15.8755114 -30.4399158) scale(.9790768 .9301229)" gradientUnits="userSpaceOnUse">
+      <stop offset=".0474945" stop-color="#ff4747" stop-opacity=".5"/>
+      <stop offset=".197093" stop-color="#ff4747" stop-opacity=".4491061"/>
+      <stop offset=".4740665" stop-color="#ff4747" stop-opacity=".314496"/>
+      <stop offset=".8451599" stop-color="#ff4747" stop-opacity=".0983283"/>
+      <stop offset="1" stop-color="#ff4747" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="radial-gradient-3" cx="82.485322" fx="82.485322" xlink:href="#radial-gradient-2"/>
+  </defs>
+  <g style="isolation: isolate;">
+    <g id="Geo">
+      <g>
+        <g>
+          <path id="face" style="fill: url(#radial-gradient);" d="M64,119.9000015c-27.9000015,0-58-17.5-58-55.9000015S36.1000023,8.0999985,64,8.0999985c15.5,0,29.7999954,5.1000004,40.4000015,14.3999996,11.5,10.1999989,17.5999985,24.6000004,17.5999985,41.5000019s-6.0999985,31.2000046-17.5999985,41.4000015c-10.5999985,9.2999954-25,14.5-40.4000015,14.5Z"/>
+          <path style="fill: #eb8f00;" d="M111.8934097,30.7688217c5.3255005,8.5975342,8.1065674,18.8431396,8.1065674,30.2312012,0,16.8999634-6.0999756,31.1999512-17.5999756,41.3999634-10.5999756,9.2999878-25,14.5-40.4000244,14.5-18.0626831,0-37.0365601-7.3466187-48.1787109-22.9390869,10.762085,17.6611938,30.9904785,25.9390869,50.1787109,25.9390869,15.4000244,0,29.8000488-5.2000122,40.4000244-14.5,11.5-10.2000122,17.5999756-24.5,17.5999756-41.3999634,0-12.7419434-3.4713745-24.0601807-10.1065674-33.2312012Z"/>
+        </g>
+        <g>
+          <g style="mix-blend-mode: multiply;">
+            <circle style="fill: url(#radial-gradient-2);" cx="31.3650271" cy="78.6256716" r="22.4743268"/>
+          </g>
+          <circle style="fill: url(#radial-gradient-3);" cx="96.6349729" cy="78.6256716" r="22.4743268"/>
+        </g>
+        <g id="mouth">
+          <path style="fill: #35220b;" d="M72.9000015,101.0999985h-17c-2.2089844,0-4-1.7910156-4-4s1.7910156-4,4-4h17c2.2089844,0,4,1.7910156,4,4s-1.7910156,4-4,4Z"/>
+        </g>
+        <g>
+          <path style="fill: #422b0d;" d="M46.9264374,27.4457038l.0997883.0064804c2.1824153.3421509,3.2814159-2.6930091.9318265-3.5470697-1.7638132-.6155975-3.7466481-.9447874-5.7489245-.9746067-5.60119-.1633263-10.7526917,2.0073948-14.3723609,5.2796996-1.8130758,1.6860474.4393103,4.0369552,2.319772,2.8563372,4.7977081-2.8951703,10.8084328-4.4088281,16.7698987-3.6208408Z"/>
+          <path style="fill: #422b0d;" d="M81.8735656,27.4457038l-.0997883.0064804c-2.1824153.3421509-3.2814159-2.6930091-.9318265-3.5470697,1.7638132-.6155975,3.7466481-.9447874,5.7489245-.9746067,5.60119-.1633263,10.7526917,2.0073948,14.3723609,5.2796996,1.8130758,1.6860474-.4393103,4.0369552-2.319772,2.8563372-4.7977081-2.8951703-10.8084328-4.4088281-16.7698987-3.6208408Z"/>
+        </g>
+        <g>
+          <g id="peepers">
+            <g>
+              <path style="fill: #fff;" d="M89.6500006,43.8999977c9.5999985,0,17.4000015,7.7999992,17.4000015,17.3999977s-7.8000031,17.4000015-17.4000015,17.4000015-17.4000015-7.8000031-17.4000015-17.4000015,7.9000015-17.3999977,17.4000015-17.3999977"/>
+              <ellipse style="fill: #422b0d;" cx="89.6500006" cy="61.3000002" rx="7.5" ry="7.6000013"/>
+            </g>
+            <g>
+              <path style="fill: #fff;" d="M39.1500044,43.7999992c9.6000023,0,17.3999977,7.7999992,17.3999977,17.3999977s-7.7999992,17.4000015-17.4000015,17.4000015-17.3999996-7.8000031-17.3999996-17.4000015,7.9000034-17.3999977,17.4000034-17.3999977"/>
+              <ellipse style="fill: #422b0d;" cx="39.1500044" cy="61.1999969" rx="7.5" ry="7.5999985"/>
+            </g>
+          </g>
+          <g id="peepers-2" data-name="peepers">
+            <path style="fill: #896024;" d="M39.4976726,56.8747189h0c-1.032971-.7162722-2.5773424-.4940102-3.5811452.9536229s-.6704909,2.9718989.3624801,3.6881711h0c1.032971.7162722,2.5773424.4940102,3.5811452-.9536229,1.0038028-1.447633.6704909-2.9718989-.3624801-3.6881711Z"/>
+          </g>
+          <g id="peepers-3" data-name="peepers">
+            <path style="fill: #896024;" d="M89.6593423,56.8747189h0c-1.032971-.7162722-2.5773424-.4940102-3.5811452.9536229-1.0038028,1.447633-.6704909,2.9718989.3624801,3.6881711h0c1.032971.7162722,2.5773424.4940102,3.5811452-.9536229,1.0038028-1.447633.6704909-2.9718989-.3624801-3.6881711Z"/>
+          </g>
+        </g>
+      </g>
+    </g>
+  </g>
 </svg>

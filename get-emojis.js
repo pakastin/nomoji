@@ -3,7 +3,7 @@ import { access, writeFile } from "fs/promises";
 const source = "noto" || "openmoji";
 
 const txt = await fetch(
-  "https://www.unicode.org/Public/17.0.0/emoji/emoji-test.txt",
+  "https://www.unicode.org/Public/18.0.0/emoji/emoji-test.txt",
 ).then((res) => res.text());
 
 const results = {};
@@ -23,15 +23,15 @@ await Promise.all(
 
     const url =
       source === "noto"
-        ? `https://raw.githubusercontent.com/googlefonts/noto-emoji/refs/heads/main/svg/emoji_u${emoji
+        ? `https://raw.githubusercontent.com/googlefonts/noto-emoji/main/2D/svg/emoji_u${emoji
             .split("-")
             .join("_")
             .toLowerCase()}.svg`
-        : `https://raw.githubusercontent.com/hfg-gmuend/openmoji/refs/heads/master/color/svg/${emoji}.svg`;
+        : `https://raw.githubusercontent.com/hfg-gmuend/openmoji/master/color/svg/${emoji}.svg`;
 
     const url2 =
       source === "noto"
-        ? `https://raw.githubusercontent.com/googlefonts/noto-emoji/refs/heads/main/third_party/region-flags/waved-svg/emoji_u${emoji
+        ? `https://raw.githubusercontent.com/googlefonts/noto-emoji/main/third_party/region-flags/waved-svg/emoji_u${emoji
             .split("-")
             .join("_")
             .toLowerCase()}.svg`
